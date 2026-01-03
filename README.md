@@ -1,5 +1,11 @@
 # kickstart.nvim
 
+Initial clone seems to have bug with treesitter on my system
+
+Github issues that match my issue: [#1802](https://github.com/nvim-lua/kickstart.nvim/issues/1802), [#1657](https://github.com/nvim-lua/kickstart.nvim/pull/1657), [#1732](https://github.com/nvim-lua/kickstart.nvim/issues/1732)
+
+Seems to be related to treesitter changing from master to main, I will keep this fork for reference but for my own config I will build it from scratch.
+
 ## Introduction
 
 A starting point for Neovim that is:
